@@ -1,0 +1,18 @@
+[project]
+name = "badcompany-enterprise-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.15.0",
+    "pydantic>=2.11.9",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.13.2",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
