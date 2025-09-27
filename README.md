@@ -52,3 +52,15 @@ uv run --directory /path/to/badcompany-enterprise-mcp --with mcp mcp run main.py
 > rules.mdを読んで以下の指示に従いなさい。
 > PRODUCT-Aが10個必要です。
 > 足りない分を製造するためのアイテムを発注しなさい。
+
+## 提供されている MCP ツール
+
+このサーバーは、`@mcp.tool` デコレータで定義された以下のツールを提供します。各ツールは AI エージェントが呼び出せるように自動的に公開されます。
+
+| ツール名 | 説明 | 引数 |
+|----------|------|------|
+| `query_stock` | 指定したアイテムの在庫数を取得します。 | `item_name: str` |
+| `query_item_required` | 製造対象アイテムに必要な部品とその数量を取得します。 | `item_name: str`, `qty: int` |
+| `order_item` | 指定したアイテムを発注（予約）します。 | `item_name: str`, `qty: int` |
+| `query_pending_orders` | 現在保留中の発注リストを取得します。 | なし |
+| `query_item_info` | アイテムの基本情報（名前・種別）を取得します。 | `item_name: str` |
